@@ -1,0 +1,34 @@
+# Images
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.bmp    binary
+*.tif    binary
+*.tiff   binary
+*.webp   binary
+*.ico    binary
+*.svg    text
+
+# Audio
+*.mp3    binary
+*.wav    binary
+*.ogg    binary
+*.flac   binary
+*.aac    binary
+*.m4a    binary
+
+# Video
+*.mp4    binary
+*.mov    binary
+*.avi    binary
+*.mkv    binary
+*.webm   binary
+
+# 3D and media assets
+*.fbx    binary
+*.obj    binary
+*.blend  binary
+*.psd    binary
+*.ai     binary
+*.pdf    binary
