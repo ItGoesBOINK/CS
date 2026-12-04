@@ -1,0 +1,3 @@
+- This lab is some free resources on sql or database querying it widely used and very easy to learn but hard to master.
+- Complete the free training linked below to get a base understanding of sql.
+- https://www.codecademy.com/learn/learn-sql
